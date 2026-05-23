@@ -1,0 +1,15 @@
+# Build output
+target/
+
+# VCS and IDE files
+.git/
+.idea/
+.vscode/
+*.iml
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
